@@ -1,0 +1,107 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Configuración personal (contiene rutas locales)
+config.json
+ruta_guardada.json
+
+# Archivos generados durante ejecución
+hunt_log.json
+*.log
+
+# Screenshots de shinies encontrados
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# ROMs (NO subir ROMs a GitHub)
+*.gba
+*.gbc
+*.gb
+*.nds
+*.zip
+*.rar
+*.7z
+
+# Emuladores
+*.exe
+VisualBoyAdvance*
+VBA*
+
+# Archivos temporales
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Base de datos local (puede contener trabajo en progreso)
+# Descomentar si no quieres compartir tu pokemon_db.json
+# bot/data/pokemon_db.json
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.directory
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
